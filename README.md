@@ -1,20 +1,22 @@
 # Pocket Universe
 
-Built by [rahulwaskel](https://github.com/rahulwaskale99) · **[Open the live demo](https://rahulwaskale99.github.io/pocket-universe/)**
+Built by [rahulwaskel](https://github.com/rahulwaskale99) · **[Open live demo](https://rahulwaskale99.github.io/pocket-universe/)** · **[View all 5 screenshots](https://rahulwaskale99.github.io/pocket-universe/screenshots/)**
 
-Drag to orbit a black hole. Press **Space** to fly to the next scene, or choose **Create in stars** to turn your handwriting into 41,000 moving points of light.
+## Screenshots
 
-[![A black hole with a glowing accretion disk, shown in the Pocket Universe interface](images/black-hole.jpg)](https://rahulwaskale99.github.io/pocket-universe/)
-
-## Explore the scenes
+[![Black Hole — a glowing disk curves around the shadow of the black hole](https://rahulwaskale99.github.io/pocket-universe/images/black-hole.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#black-hole)
 
 | Ringed Planet | Spiral Galaxy |
 | --- | --- |
-| ![A blue planet with sweeping rings and two moons](images/ringed-planet.jpg) | ![A spiral galaxy of 95,000 individual stars](images/spiral-galaxy.jpg) |
+| [![A blue planet with rings and two moons](https://rahulwaskale99.github.io/pocket-universe/images/ringed-planet.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#ringed-planet) | [![A galaxy with 95,000 stars](https://rahulwaskale99.github.io/pocket-universe/images/spiral-galaxy.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#spiral-galaxy) |
 | **Red Giant** | **Stardust** |
-| ![Fiery loops above the surface of a red giant](images/red-giant.jpg) | ![The name rahulwaskel written in blue and violet stars](images/stardust.jpg) |
+| [![Glowing loops on the surface of a red giant](https://rahulwaskale99.github.io/pocket-universe/images/red-giant.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#red-giant) | [![The name rahulwaskel written in 41,000 stars](https://rahulwaskale99.github.io/pocket-universe/images/stardust.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#stardust) |
+
+Select a screenshot to see it at full size in the [gallery](https://rahulwaskale99.github.io/pocket-universe/screenshots/).
 
 ## Try it
+
+Drag to orbit a black hole. Press **Space** to fly to the next scene, or choose **Create in stars** to turn your handwriting into 41,000 moving points of light.
 
 Turn on sound and click across the sky from left to right. Each ripple plays a different note. Drag the time slider below zero to reverse the motion, or pause to frame a wallpaper.
 
@@ -33,7 +35,7 @@ Turn on sound and click across the sky from left to right. Each ripple plays a d
 
 ## Run offline
 
-Download [index.html](https://raw.githubusercontent.com/rahulwaskale99/pocket-universe/main/index.html) and open it in a browser with WebGL 2 enabled. The graphics, audio, and drawing tools run locally. The screenshots are only for this README.
+Download [index.html](https://raw.githubusercontent.com/rahulwaskale99/pocket-universe/main/index.html) and open it in a browser with WebGL 2 enabled. The graphics, audio, and drawing tools run locally. The screenshots are separate from the app.
 
 ## How it works
 

@@ -1,6 +1,8 @@
+<p align="center"><a href="https://github.com/rahulwaskale99"><img src="https://raw.githubusercontent.com/rahulwaskale99/rahulwaskale99/main/gallery/signature.svg" width="145" alt="waskel_ji"></a><br><sub>pocket-universe &nbsp; · &nbsp; <a href="https://rahulwaskale99.github.io/stressframe/?guide=pocket-universe">Quick start &amp; optional AI help</a></sub></p>
+
 # Pocket Universe
 
-Built by [rahulwaskel](https://github.com/rahulwaskale99) · **[Open live demo](https://rahulwaskale99.github.io/pocket-universe/)** · **[View all 5 screenshots](https://rahulwaskale99.github.io/pocket-universe/screenshots/)**
+Built by [waskel_ji](https://github.com/rahulwaskale99) · **[Open live demo](https://rahulwaskale99.github.io/pocket-universe/)** · **[View all 5 screenshots](https://rahulwaskale99.github.io/pocket-universe/screenshots/)**
 
 ## Screenshots
 
@@ -10,7 +12,7 @@ Built by [rahulwaskel](https://github.com/rahulwaskale99) · **[Open live demo](
 | --- | --- |
 | [![A blue planet with rings and two moons](https://rahulwaskale99.github.io/pocket-universe/images/ringed-planet.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#ringed-planet) | [![A galaxy with 95,000 stars](https://rahulwaskale99.github.io/pocket-universe/images/spiral-galaxy.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#spiral-galaxy) |
 | **Red Giant** | **Stardust** |
-| [![Glowing loops on the surface of a red giant](https://rahulwaskale99.github.io/pocket-universe/images/red-giant.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#red-giant) | [![The name rahulwaskel written in 41,000 stars](https://rahulwaskale99.github.io/pocket-universe/images/stardust.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#stardust) |
+| [![Glowing loops on the surface of a red giant](https://rahulwaskale99.github.io/pocket-universe/images/red-giant.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#red-giant) | [![The name waskel_ji written in 41,000 stars](https://rahulwaskale99.github.io/pocket-universe/images/stardust.jpg)](https://rahulwaskale99.github.io/pocket-universe/screenshots/#stardust) |
 
 Select a screenshot to see it at full size in the [gallery](https://rahulwaskale99.github.io/pocket-universe/screenshots/).
 

@@ -24,7 +24,7 @@ function thumbnails(){
   if(i===4){writeText('✦');gather()}
   render({index:i,zoom:[1.22,1.49,.76,1.91,1.74][i],center:[.5,.5],time:3});
   btn.style.backgroundImage='url('+canvas.toDataURL('image/jpeg',.93)+')';
-  if(i===4){writeText('rahulwaskel');gather()}
+  if(i===4){writeText('waskel_ji');gather()}
   worlds.append(btn);chips.push(btn);
  }
 }
